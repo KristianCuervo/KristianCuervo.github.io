@@ -35,6 +35,7 @@ h2{font-size:1.15em;margin-top:2em}
 
 /* Art */
 .block,.project{margin-bottom:3.5em}
+.block+.block{margin-top:-2em}
 .block h2,.project h2{font-size:1em;margin:0}
 .cv{list-style:none;margin:.3em 0 0;padding:0}
 .cv li,.ph-head{display:flex;justify-content:space-between;align-items:baseline;gap:1.5em}
