@@ -11,7 +11,7 @@
 html{-webkit-text-size-adjust:100%}
 body{
   margin:0;background:var(--bg);color:var(--ink);
-  font:450 clamp(17px,1.05rem + .35vw,21px)/1.5 "IBM Plex Serif",Georgia,serif;
+  font:450 clamp(13.6px,.84rem + .28vw,16.8px)/1.5 "IBM Plex Serif",Georgia,serif;
   font-feature-settings:"kern","liga";
   min-height:100vh;display:flex;flex-direction:column;
 }
