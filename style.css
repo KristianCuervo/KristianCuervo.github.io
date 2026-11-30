@@ -5,7 +5,7 @@
 @font-face{font-family:"IBM Plex Serif";font-weight:600;font-style:normal;font-display:swap;src:url(fonts/IBMPlexSerif-SemiBold.woff2) format("woff2")}
 :root{
   --bg:#FAFAFA; --ink:#0D0D0D; --link:#FF3434; --mute:#6b6b6b; --rule:#e2e2e2;
-  --measure:36em; color-scheme:light;
+  --measure:48em; color-scheme:light;
 }
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
@@ -26,7 +26,7 @@ nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem
 nav a[aria-current=page]{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
 
 main{flex:1}
-main p{margin:0 0 1.5em;max-width:62ch}
+main p{margin:0 0 1.5em}
 h1,h2,h3{font-weight:600;line-height:1.15;margin:0 0 .6em;text-wrap:balance}
 h1{font-size:1.6em}
 h2{font-size:1.15em;margin-top:2em}
