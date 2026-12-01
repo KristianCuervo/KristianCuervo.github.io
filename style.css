@@ -37,7 +37,7 @@ h2{font-size:1.15em;margin-top:2em}
 .block{margin-bottom:3.5em}
 .project{margin-bottom:7em}
 .project>:last-child{margin-bottom:0}
-.project:last-child{margin-bottom:2em}
+.project:last-child{margin-bottom:0;min-height:calc(100vh - 4em)}
 .block+.block{margin-top:-2em}
 .block h2,.project h2{font-size:1em;margin:0}
 .cv{list-style:none;margin:.3em 0 0;padding:0}
