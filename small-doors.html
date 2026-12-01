@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Small doors — Kristián Cuervo</title>
+<title>Porten I Orten (A6) — Kristián Cuervo</title>
 <link rel="preload" href="fonts/IBMPlexSerif-Text.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=1ecdfeeb">
 </head><body>
@@ -15,7 +15,7 @@
 </div></header>
 <main><div class="wrap wide">
 <div class="product">
-<div class="carousel" aria-roledescription="carousel" aria-label="Small doors prints">
+<div class="carousel" aria-roledescription="carousel" aria-label="Porten I Orten (A6) prints">
 <div class="stage">
 <button class="side prev" type="button" aria-label="Previous print"><img alt="" src="img/shop/small/nykroppagatan-18-400.jpg" width="400" height="564"></button>
 <div class="frame"><img class="cur" src="img/shop/small/forshagagatan-7-800.jpg" width="800" height="1128" alt="Forshagagatan 7"></div>
@@ -24,11 +24,11 @@
 <div class="arrows"><button class="arr l" type="button" aria-label="Previous print"><svg viewBox="0 0 20 24" aria-hidden="true"><polygon points="20,0 20,24 0,12"/></svg></button><span id="pname" aria-live="polite">Forshagagatan 7</span><button class="arr r" type="button" aria-label="Next print"><svg viewBox="0 0 20 24" aria-hidden="true"><polygon points="0,0 20,12 0,24"/></svg></button></div>
 </div>
 <div class="info">
-<div class="ph-head"><strong>Small doors</strong><strong class="yr">78 kr</strong></div>
+<div class="ph-head"><strong>Porten I Orten (A6)</strong><strong class="yr">78 kr</strong></div>
 <p>These fine art prints are from my project Porten I Orten, which has been exhibited during 2025/2026.</p>
 <p>Paper: Hahnemuhle Fine Art Smooth Rag Pearl</p>
 <p>Size: A6, 10.5x14.8 (cm)</p>
-<p class="gap">Please <a id="buy" href="mailto:kristiancuervo12@gmail.com?subject=Order%3A%20Small%20doors%20%E2%80%93%20Forshagagatan%207">email me</a> with the name of the prints (seen below the print navigation window) which you wish to buy, and the shipping address.</p>
+<p class="gap">Please <a id="buy" href="mailto:kristiancuervo12@gmail.com?subject=Order%3A%20Porten%20I%20Orten%20(A6)%20%E2%80%93%20Forshagagatan%207">email me</a> with the name of the prints (seen below the print navigation window) which you wish to buy, and the shipping address.</p>
 <p class="gap">Shipping costs:<br>22kr to anywhere in Sweden.<br>EU orders are handled case by case.</p>
 </div>
 </div>
@@ -52,7 +52,7 @@ const show=k=>{
  const p=prints[i],a=prints[(i-1+L)%L],b=prints[(i+1)%L];
  cur.src=src(p.f,800);cur.alt=p.name;pv.src=src(a.f,400);nx.src=src(b.f,400);
  nm.textContent=p.name;
- buy.href="mailto:kristiancuervo12@gmail.com?subject="+encodeURIComponent("Order: Small doors – "+p.name);
+ buy.href="mailto:kristiancuervo12@gmail.com?subject="+encodeURIComponent("Order: Porten I Orten (A6) – "+p.name);
 };
 const go=d=>show(i+d);
 document.querySelectorAll(".prev,.arr.l").forEach(e=>e.addEventListener("click",()=>go(-1)));
