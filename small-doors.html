@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Small doors — Kristián Cuervo</title>
 <link rel="preload" href="fonts/IBMPlexSerif-Text.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=c7b16d8e">
+<link rel="stylesheet" href="style.css?v=42dee0a2">
 </head><body>
 <header><div class="wrap">
 <a class="name" href="index.html">Kristián Cuervo</a>
@@ -17,41 +17,40 @@
 <div class="product">
 <div class="carousel" aria-roledescription="carousel" aria-label="Small doors prints">
 <div class="stage">
-<button class="side prev" type="button" aria-label="Previous print"><img alt="" src="img/porten/porten-3-400.jpg" width="400" height="600"></button>
-<img class="cur" src="img/porten/porten-5-800.jpg" width="800" height="1200" alt="Russinvägen 13">
-<button class="side next" type="button" aria-label="Next print"><img alt="" src="img/porten/porten-1-400.jpg" width="400" height="600"></button>
+<button class="side prev" type="button" aria-label="Previous print"><img alt="" src="img/shop/small/nykroppagatan-18-400.jpg" width="400" height="589"></button>
+<div class="frame"><img class="cur" src="img/shop/small/forshagagatan-7-800.jpg" width="800" height="1158" alt="Forshagagatan 7"></div>
+<button class="side next" type="button" aria-label="Next print"><img alt="" src="img/shop/small/russinvagen-17-400.jpg" width="400" height="591"></button>
 </div>
-<div class="arrows"><button class="arr l" type="button" aria-label="Previous print"></button><button class="arr r" type="button" aria-label="Next print"></button></div>
+<div class="arrows"><button class="arr l" type="button" aria-label="Previous print"></button><span id="pname" aria-live="polite">Forshagagatan 7</span><button class="arr r" type="button" aria-label="Next print"></button></div>
 </div>
 <div class="info">
-<div class="ph-head"><span>Small doors</span><span class="yr">79 kr</span></div>
-<p aria-live="polite">Viewing: <span id="pname">Russinvägen 13</span></p>
+<div class="ph-head"><strong>Small doors</strong><strong class="yr">78 kr</strong></div>
 <p>These fine art prints are from my project Porten I Orten, which has been exhibited during 2025/2026.</p>
 <p>Paper: Hahnemuhle Fine Art Smooth Rag Pearl</p>
 <p>Size: A6, 10.5x14.8 (cm)</p>
-<p class="links"><a id="buy" href="mailto:kristiancuervo12@gmail.com?subject=Order%3A%20Small%20doors%20%E2%80%93%20Russinv%C3%A4gen%2013">Buy</a><a href="webshop.html">Back to webshop</a></p>
+<p class="gap">Please <a id="buy" href="mailto:kristiancuervo12@gmail.com?subject=Order%3A%20Small%20doors%20%E2%80%93%20Forshagagatan%207">email me</a> with the name of the prints (seen below the print navigation window) which you wish to buy, and the shipping address.</p>
+<p class="gap">Shipping costs:<br>22kr to anywhere in Sweden.<br>EU orders are handled case by case.</p>
 </div>
 </div>
 <script>
 {
-/* Print names: replace placeholders with real names. Order = carousel order. */
+/* To add a print: put img/shop/small/<slug>-400.jpg and -800.jpg in place
+   (python3 tools/add_print.py does it), then add {f:"<slug>",name:"<Street Number>"} below. */
 const prints=[
- {n:5,name:"Russinvägen 13"},
- {n:1,name:"Print 2"},
- {n:2,name:"Print 3"},
- {n:4,name:"Print 4"},
- {n:6,name:"Print 5"},
- {n:3,name:"Print 6"}
+ {f:"forshagagatan-7",name:"Forshagagatan 7"},
+ {f:"russinvagen-17",name:"Russinvägen 17"},
+ {f:"bagarfruvagen-19",name:"Bagarfruvägen 19"},
+ {f:"nykroppagatan-18",name:"Nykroppagatan 18"}
 ];
 const $=s=>document.querySelector(s);
 const cur=$(".cur"),pv=$(".prev img"),nx=$(".next img"),nm=$("#pname"),buy=$("#buy");
-const src=(n,w)=>`img/porten/porten-${n}-${w}.jpg`;
-prints.forEach(p=>{const i=new Image();i.src=src(p.n,800)});
+const src=(f,w)=>`img/shop/small/${f}-${w}.jpg`;
+prints.forEach(p=>{const i=new Image();i.src=src(p.f,800)});
 let i=0;
 const show=k=>{
  const L=prints.length;i=(k+L)%L;
  const p=prints[i],a=prints[(i-1+L)%L],b=prints[(i+1)%L];
- cur.src=src(p.n,800);cur.alt=p.name;pv.src=src(a.n,400);nx.src=src(b.n,400);
+ cur.src=src(p.f,800);cur.alt=p.name;pv.src=src(a.f,400);nx.src=src(b.f,400);
  nm.textContent=p.name;
  buy.href="mailto:kristiancuervo12@gmail.com?subject="+encodeURIComponent("Order: Small doors – "+p.name);
 };
