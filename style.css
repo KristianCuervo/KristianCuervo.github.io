@@ -56,6 +56,9 @@ h2{font-size:1.15em;margin-top:2em}
 @media(max-width:600px){.triptych{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
 .links{display:flex;gap:2em}
 .cover{display:block;width:100%;max-width:198px;height:auto;margin:.5em auto 0;mix-blend-mode:multiply}
+.shop{list-style:none;margin:1em 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:2em clamp(2em,8vw,6em)}
+.shop a{display:flex;flex-direction:column;align-items:center;gap:.9em;text-align:center}
+.shop img{display:block;width:11em;height:auto;aspect-ratio:2/3;object-fit:cover;background:#e9e9e9}
 .plates img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#e9e9e9}
 
 /* Lists (Maths, Shop) */
