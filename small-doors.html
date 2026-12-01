@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Porten I Orten (A6) — Kristián Cuervo</title>
 <link rel="preload" href="fonts/IBMPlexSerif-Text.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=1ecdfeeb">
+<link rel="stylesheet" href="style.css?v=b1e3a110">
 </head><body>
 <header><div class="wrap">
 <a class="name" href="index.html">Kristián Cuervo</a>
@@ -17,18 +17,18 @@
 <div class="product">
 <div class="carousel" aria-roledescription="carousel" aria-label="Porten I Orten (A6) prints">
 <div class="stage">
-<button class="side prev" type="button" aria-label="Previous print"><img alt="" src="img/shop/small/nykroppagatan-18-400.jpg" width="400" height="564"></button>
-<div class="frame"><img class="cur" src="img/shop/small/forshagagatan-7-800.jpg" width="800" height="1128" alt="Forshagagatan 7"></div>
-<button class="side next" type="button" aria-label="Next print"><img alt="" src="img/shop/small/russinvagen-17-400.jpg" width="400" height="564"></button>
+<button class="side prev" type="button" aria-label="Previous print"><img alt="" src="img/shop/small/gubbangsvagen-98-400.jpg" width="400" height="564"></button>
+<div class="frame"><div class="mat"><img class="cur" src="img/shop/small/russinvagen-17-800.jpg" width="800" height="1128" alt="Russinvägen 17"></div></div>
+<button class="side next" type="button" aria-label="Next print"><img alt="" src="img/shop/small/sirapsvagen-23-400.jpg" width="400" height="564"></button>
 </div>
-<div class="arrows"><button class="arr l" type="button" aria-label="Previous print"><svg viewBox="0 0 20 24" aria-hidden="true"><polygon points="20,0 20,24 0,12"/></svg></button><span id="pname" aria-live="polite">Forshagagatan 7</span><button class="arr r" type="button" aria-label="Next print"><svg viewBox="0 0 20 24" aria-hidden="true"><polygon points="0,0 20,12 0,24"/></svg></button></div>
+<div class="arrows"><button class="arr l" type="button" aria-label="Previous print"><svg viewBox="0 0 20 24" aria-hidden="true"><polygon points="20,0 20,24 0,12"/></svg></button><span id="pname" aria-live="polite">Russinvägen 17</span><button class="arr r" type="button" aria-label="Next print"><svg viewBox="0 0 20 24" aria-hidden="true"><polygon points="0,0 20,12 0,24"/></svg></button></div>
 </div>
 <div class="info">
 <div class="ph-head"><strong>Porten I Orten (A6)</strong><strong class="yr">78 kr</strong></div>
 <p>These fine art prints are from my project Porten I Orten, which has been exhibited during 2025/2026.</p>
 <p>Paper: Hahnemuhle Fine Art Smooth Rag Pearl</p>
 <p>Size: A6, 10.5x14.8 (cm)</p>
-<p class="gap">Please <a id="buy" href="mailto:kristiancuervo12@gmail.com?subject=Order%3A%20Porten%20I%20Orten%20(A6)%20%E2%80%93%20Forshagagatan%207">email me</a> with the name of the prints (seen below the print navigation window) which you wish to buy, and the shipping address.</p>
+<p class="gap">Please <a id="buy" href="mailto:kristiancuervo12@gmail.com?subject=Order%3A%20Porten%20I%20Orten%20(A6)%20%E2%80%93%20Russinv%C3%A4gen%2017">email me</a> with the name of the prints (seen below the print navigation window) which you wish to buy, and the shipping address.</p>
 <p class="gap">Shipping costs:<br>22kr to anywhere in Sweden.<br>EU orders are handled case by case.</p>
 </div>
 </div>
@@ -37,10 +37,14 @@
 /* To add a print: put img/shop/small/<slug>-400.jpg and -800.jpg in place
    (python3 tools/add_print.py Streetname_Number.jpg crops to A6 and resizes), then add {f:"<slug>",name:"<Street Number>"} below. */
 const prints=[
- {f:"forshagagatan-7",name:"Forshagagatan 7"},
- {f:"russinvagen-17",name:"Russinvägen 17"},
  {f:"bagarfruvagen-19",name:"Bagarfruvägen 19"},
- {f:"nykroppagatan-18",name:"Nykroppagatan 18"}
+ {f:"forshagagatan-7",name:"Forshagagatan 7"},
+ {f:"mandagsvagen-0",name:"Måndagsvägen 0"},
+ {f:"nykroppagatan-18",name:"Nykroppagatan 18"},
+ {f:"gubbangsvagen-98",name:"Gubbängsvägen 98"},
+ {f:"russinvagen-17",name:"Russinvägen 17"},
+ {f:"sirapsvagen-23",name:"Sirapsvägen 23"},
+ {f:"vikstensvagen-55",name:"Vikstensvägen 55"}
 ];
 const $=s=>document.querySelector(s);
 const cur=$(".cur"),pv=$(".prev img"),nx=$(".next img"),nm=$("#pname"),buy=$("#buy");
@@ -61,7 +65,7 @@ document.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")go(-1);if(e.key==
 let x0=null;const st=$(".stage");
 st.addEventListener("touchstart",e=>{x0=e.touches[0].clientX},{passive:true});
 st.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(dx<0?1:-1);x0=null});
-show(0);
+show(Math.max(0,prints.findIndex(p=>p.f==="russinvagen-17")));
 }
 </script>
 </div></main>
