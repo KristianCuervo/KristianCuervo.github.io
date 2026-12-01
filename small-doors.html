@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Small doors — Kristián Cuervo</title>
+<link rel="preload" href="fonts/IBMPlexSerif-Text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=c7b16d8e">
+</head><body>
+<header><div class="wrap">
+<a class="name" href="index.html">Kristián Cuervo</a>
+<nav aria-label="Primary"><ul>
+<li><a href="art.html">Art</a></li>
+<li><a href="maths.html">Maths</a></li>
+<li><a href="webshop.html" aria-current="page">Webshop</a></li>
+</ul></nav>
+</div></header>
+<main><div class="wrap wide">
+<div class="product">
+<div class="carousel" aria-roledescription="carousel" aria-label="Small doors prints">
+<div class="stage">
+<button class="side prev" type="button" aria-label="Previous print"><img alt="" src="img/porten/porten-3-400.jpg" width="400" height="600"></button>
+<img class="cur" src="img/porten/porten-5-800.jpg" width="800" height="1200" alt="Russinvägen 13">
+<button class="side next" type="button" aria-label="Next print"><img alt="" src="img/porten/porten-1-400.jpg" width="400" height="600"></button>
+</div>
+<div class="arrows"><button class="arr l" type="button" aria-label="Previous print"></button><button class="arr r" type="button" aria-label="Next print"></button></div>
+</div>
+<div class="info">
+<div class="ph-head"><span>Small doors</span><span class="yr">79 kr</span></div>
+<p aria-live="polite">Viewing: <span id="pname">Russinvägen 13</span></p>
+<p>These fine art prints are from my project Porten I Orten, which has been exhibited during 2025/2026.</p>
+<p>Paper: Hahnemuhle Fine Art Smooth Rag Pearl</p>
+<p>Size: A6, 10.5x14.8 (cm)</p>
+<p class="links"><a id="buy" href="mailto:kristiancuervo12@gmail.com?subject=Order%3A%20Small%20doors%20%E2%80%93%20Russinv%C3%A4gen%2013">Buy</a><a href="webshop.html">Back to webshop</a></p>
+</div>
+</div>
+<script>
+{
+/* Print names: replace placeholders with real names. Order = carousel order. */
+const prints=[
+ {n:5,name:"Russinvägen 13"},
+ {n:1,name:"Print 2"},
+ {n:2,name:"Print 3"},
+ {n:4,name:"Print 4"},
+ {n:6,name:"Print 5"},
+ {n:3,name:"Print 6"}
+];
+const $=s=>document.querySelector(s);
+const cur=$(".cur"),pv=$(".prev img"),nx=$(".next img"),nm=$("#pname"),buy=$("#buy");
+const src=(n,w)=>`img/porten/porten-${n}-${w}.jpg`;
+prints.forEach(p=>{const i=new Image();i.src=src(p.n,800)});
+let i=0;
+const show=k=>{
+ const L=prints.length;i=(k+L)%L;
+ const p=prints[i],a=prints[(i-1+L)%L],b=prints[(i+1)%L];
+ cur.src=src(p.n,800);cur.alt=p.name;pv.src=src(a.n,400);nx.src=src(b.n,400);
+ nm.textContent=p.name;
+ buy.href="mailto:kristiancuervo12@gmail.com?subject="+encodeURIComponent("Order: Small doors – "+p.name);
+};
+const go=d=>show(i+d);
+document.querySelectorAll(".prev,.arr.l").forEach(e=>e.addEventListener("click",()=>go(-1)));
+document.querySelectorAll(".next,.arr.r").forEach(e=>e.addEventListener("click",()=>go(1)));
+document.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")go(-1);if(e.key==="ArrowRight")go(1)});
+let x0=null;const st=$(".stage");
+st.addEventListener("touchstart",e=>{x0=e.touches[0].clientX},{passive:true});
+st.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(dx<0?1:-1);x0=null});
+show(0);
+}
+</script>
+</div></main>
+<footer><div class="wrap"><ul>
+<li><a href="CV-Cuervo-Kristian.pdf">CV</a></li>
+<li><a href="https://www.linkedin.com/in/kristi%C3%A1n-cuervo/" rel="me">LinkedIn</a></li>
+<li><a href="https://github.com/KristianCuervo" rel="me">GitHub</a></li>
+<li><a href="https://www.instagram.com/kristian.cuervo/" rel="me">Instagram</a></li>
+</ul></div></footer>
+</body></html>
