@@ -44,6 +44,7 @@ h2{font-size:1.15em;margin-top:2em}
 .cv li,.ph-head{display:flex;justify-content:space-between;align-items:baseline;gap:1.5em}
 .yr{white-space:nowrap;font-variant-numeric:tabular-nums}
 .ph-head .yr{font-weight:600}
+.project h2{scroll-margin-top:2em}
 .project p{margin:0 0 1.75em}
 .plates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(4px,.75em,12px)}
 .plates{margin-inline:calc(-1 * max(0px,min(11em,(100vw - 100%)/2 - 16px)))}
