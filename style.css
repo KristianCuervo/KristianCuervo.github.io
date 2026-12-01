@@ -79,7 +79,7 @@ h2{font-size:1.15em;margin-top:2em}
 .arr:focus-visible{outline:2px solid var(--link);outline-offset:4px}
 .info{padding-top:.5em}.info strong{font-weight:600}.info .gap{margin-top:2.2em}.info .ph-head{margin-bottom:1.2em}.info p{margin:0 0 1.2em}
 @media(max-width:700px){.product{grid-template-columns:minmax(0,1fr);gap:2em}}
-.portrait{display:block;width:37.5%;height:auto;margin:2.5em auto 0;background:#e9e9e9}
+.portrait{display:block;width:25%;height:auto;margin:2.5em auto 0;background:#e9e9e9}
 .plates img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#e9e9e9}
 
 /* Lists (Maths, Shop) */
